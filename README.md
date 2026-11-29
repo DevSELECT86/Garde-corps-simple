@@ -30,30 +30,6 @@ Le résultat retenu est celui qui respecte :
 - **Framework** : .NET Framework **4.7.2**
 - **Type de projet** : application desktop (`WinExe`)
 
-## ▶️ Exécution (Visual Studio 2026)
-
-1. Ouvrir la solution : `Garde-corps simples.sln`
-2. Choisir la configuration (`Debug` ou `Release`)
-3. Lancer avec **F5** (ou **Ctrl+F5**)
-
-## 📦 Build
-
-Les sorties sont générées dans :
-
-- `Garde-corps simples/bin/Debug/`
-- `Garde-corps simples/bin/Release/`
-
-## 📁 Structure du projet
-
-```text
-Garde-corps simples/
-├─ Form1.cs                # Logique de calcul et interactions UI
-├─ Form1.Designer.cs       # Définition des contrôles WinForms
-├─ Program.cs              # Point d’entrée de l’application
-├─ App.config
-├─ Resources/
-└─ Properties/
-```
 
 ## ℹ️ Notes
 
