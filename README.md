@@ -1,5 +1,8 @@
 # Garde-corps simples v1.2
 
+![Capture d'écran de l'application](<Capture d'écran 2026-11-29 222136.png>)
+
+
 Application Windows Forms (.NET Framework 4.7.2) pour aider au dimensionnement d’un garde-corps simple, en proposant une répartition de barreaux et un entraxe (`EA`) au plus proche d’une valeur cible (110 mm par défaut).
 
 ## ✨ Fonctionnalités
