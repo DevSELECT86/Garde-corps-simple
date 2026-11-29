@@ -1,4 +1,4 @@
-# Garde-corps simples v1.2
+# Garde-corps simple v1.2
 
 ![Capture d'écran de l'application](<Capture d'écran 2026-11-29 222136.png>)
 
